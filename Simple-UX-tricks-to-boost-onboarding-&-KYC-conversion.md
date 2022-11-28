@@ -20,7 +20,7 @@ In this article, I would like to present some of the things we did in order to l
 
 We hope this article can help others understand how
 
-> A bit about Rewire Before Rewire was a digital bank for migrant workers worldwide, it was mainly a money transfer service for migrant workers in Israel. In the following article we will discuss those good ol’ days…
+> Rewire was a digital bank for migrant workers worldwide, it was mainly a money transfer service for migrant workers in Israel. In the following article we will discuss those good ol’ days…
 
 # Introduction
 
