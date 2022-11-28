@@ -9,7 +9,7 @@ Working at a digital bank got us to create **Ballerine.io**, an open-source Iden
 
 But first, I’d love to tell a bit about some of the experiences we had, that got us to understand that such a tool is required in the world.
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*cmjKn_6zbWP4q4k-sO0uGA.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/Cover%20image.jpg" width="800px">
 </p>
 
 
@@ -90,7 +90,7 @@ Let’s keep them occupied while the ID is being verified.
 
 A/B test — We switched between the flow’s parts so the user will start the ID processing flow early in the flow and the time-consuming address form will keep the user occupied while his ID is being processed.
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*-4u8Qxb9OKA6cIFtjzmRgQ.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/flow%20steps%20diagram.jpg" width="800px">
 </p>
 
 
@@ -113,7 +113,7 @@ Selfies instead of IDs, IDs instead of selfies,
 
 Just asking ourselves didn’t get us far, so eventually, we opened our computers and looked at the flow.
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*0Vej07RXL_wyZdZxZ5PR9Q.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/3rd+part+flow.jpg" width="800px">
 </p>
 
 
@@ -143,7 +143,7 @@ Oh, so while we’re at it, we should redesign the flow to be on-brand!
 
 Introducing our new KYC flow!
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*zoOVp0CLNE8obRoziSUxTw.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/new%20KYC%20flow.jpg" width="800px">
 </p>
 
 
@@ -153,7 +153,7 @@ ID upload screens
 -   We placed a progress bar so the user will know how many steps they need to go through and in which step they are right now.
 -   We added a dark overlay with a cut-out viewport onto the camera screen (second image from the right) so users will place their ID inside of it, once photographed the image the user reviews appears to be only what was in the cut-out overlay viewport and they need to approve that the image is not cut. When we receive the image we actually get the full one that the camera took, that way, fewer images are cut and more images can be processed.
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*aP7W6NYMVhTW88MzW5Qbkw.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/ID%20back%20side.jpg" width="800px">
 </p>
 
 If needed, the user is asked for the ID’s back side
@@ -162,7 +162,7 @@ If needed, the user is asked for the ID’s back side
 -   If we understand mid-flow that users need to provide us with more information they would suddenly have a “half step” in the progress bar.
 -   Added a clear title on the camera screen.
 
-<p align="center"><img src="https://miro.medium.com/max/1400/1*ANr4FF_R3gjMzuMAnMRTqA.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/Selfie.jpg" width="800px">
 </p>
 
 
@@ -186,7 +186,7 @@ Our KYC conversion rate is performing 23% better than the previous one! Making o
 **Impacting thousands of new users each month!**
 
 ### One last thing
-<p align="center"><img src="https://miro.medium.com/max/1400/1*mXy4nx5V2HwXbfzfhIkc_g.png" width="800px">
+<p align="center"><img src="https://blrn-staging-assets.s3.eu-central-1.amazonaws.com/Address%20steps.jpg" width="800px">
 </p>
 
 
@@ -212,3 +212,5 @@ If you enjoyed the article, check out our open-source KYC and risk infrastractur
 
 
 Thanks.
+
+Nitzan from Ballerine.
